@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            body,
+            html {
+                overflow-y: hidden;
+                margin: 0;
+                background-color: rgb(255, 255, 255);
+                height: 100%;
+            }
+            .conteiner_v {
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+            }
+            p {
+                text-align: center;
+                margin: 0;
+            }
+            .conteiner {
+                flex-direction: row-reverse;
+                display: flex;
+                flex: 8;
+            }
+            header {
+                margin-bottom: 10px;
+                flex: 1;
+                background-color: rgb(225, 226, 226);
+                justify-content: center;
+            }
+            section {
+                background-color: rgb(225, 226, 226);
+                flex: 7;
+            }
+            article {
+                margin-top: 5%;
+                background-color: rgb(147, 153, 153);
+                height: 90%;
+                margin-bottom: 5%;
+            }
+            aside {
+                background-color: rgb(225, 226, 226);
+                flex: 3;
+            }
+            footer {
+                margin-top: 10px;
+                flex: 1;
+                background-color: rgb(225, 226, 226);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="conteiner_v">
+            <header>
+                <p>HEADER</p>
+            </header>
+            <div class="conteiner">
+                <section>
+                    <p>SECTION</p>
+                    <article>
+                        <p>ARTICLE</p>
+                    </article>
+                </section>
+                <aside>
+                    <p>ASIDE</p>
+                </aside>
+            </div>
+
+            <footer>
+                <p>FOOTER</p>
+            </footer>
+        </div>
+    </body>
+</html>
